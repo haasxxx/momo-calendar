@@ -14,9 +14,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.7
-      - run: unzip -q MomoCalendar-android.zip
-      - run: cd MomoCalendar && gradle assembleDebug --no-daemon
+      - run: unzip -q MomoPogoda-android.zip
+      - run: cd MomoPogoda && gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: MomoCalendar
-          path: MomoCalendar/app/build/outputs/apk/debug/app-debug.apk
+          name: MomoPogoda
+          path: MomoPogoda/app/build/outputs/apk/debug/app-debug.apk
